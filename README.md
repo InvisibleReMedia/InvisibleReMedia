@@ -2,7 +2,7 @@
 - 👀 I’m interested in programming software
 - 🌱 I’m currently learning DASH, threejs.org, HTML, CSS, JavaScript
 - 💞️ I’m looking to collaborate on some interesting projects
-- 📫 I'm a self-man employed ... leave me a message in github.com
+- 📫 Leave me a message in github.com
 
 
 <!---
